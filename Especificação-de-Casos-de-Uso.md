@@ -18,4 +18,200 @@
 | Fluxo Alternativo | 2a. Se não houver um cadastro com o e-mail informado pelo usuário, o sistema notifica o usuário que não existe cadastro com esse e-mail. |
 | Fluxo Exceção | 3a. Se o banco de dados ou o servidor estiverem fora do ar, o sistema informa o usuário e pede que tente novamente depois. |
 
+| - | UC-03: Recuperação de senha via email |
+| - | --------------- |
+| Função | Permitir que o usuário recupere sua senha por meio do e-mail |
+| Atores | Usuário |
+| Pré-condição | O usuário deve estar cadastrado no sistema |
+| Pós-condição | O usuário recebe um link para redefinir a senha |
+| Fluxo principal | 1. O usuário acessa a página de recuperação de senha.<br>2. O usuário informa o e-mail cadastrado.<br>3. O sistema envia um e-mail com um link de recuperação de senha.<br>4. O usuário acessa o link e redefine sua senha. |
+| Fluxo Alternativo | 2a. Se o e-mail informado não estiver cadastrado, o sistema notifica o usuário. |
+
+| - | UC-04: Alteração de senha |
+| - | --------------- |
+| Função | Permitir que o usuário altere sua senha |
+| Atores | Usuário |
+| Pré-condição | O usuário deve estar autenticado |
+| Pós-condição | A senha será alterada e o usuário poderá usá-la no próximo login |
+| Fluxo principal | 1. O usuário acessa a página de alteração de senha.<br>2. O usuário insere a senha atual e a nova senha.<br>3. O sistema valida a senha atual e altera para a nova. |
+
+| - | UC-05: Modificação de cadastro |
+| - | --------------- |
+| Função | Permitir que o usuário modifique os dados do seu cadastro |
+| Atores | Usuário |
+| Pré-condição | O usuário deve estar autenticado |
+| Pós-condição | O cadastro será atualizado com as novas informações |
+| Fluxo principal | 1. O usuário acessa a página de modificação de cadastro.<br>2. O usuário altera os dados desejados (ex: nome, e-mail).<br>3. O sistema valida e salva as modificações. |
+
+| - | UC-06: Guia do iniciante |
+| - | --------------- |
+| Função | Fornecer um guia para novos usuários entenderem o funcionamento do sistema |
+| Atores | Usuário |
+| Pré-condição | - |
+| Pós-condição | O usuário terá acesso a um guia explicativo |
+| Fluxo principal | 1. O usuário acessa a página do guia do iniciante.<br>2. O sistema exibe um tutorial explicando as principais funcionalidades. |
+
+| - | UC-07: Notificação por bloqueio |
+| - | --------------- |
+| Função | Notificar o usuário quando sua conta for bloqueada |
+| Atores | Usuário |
+| Pré-condição | A conta do usuário precisa ter sido bloqueada |
+| Pós-condição | O usuário receberá uma notificação sobre o bloqueio |
+| Fluxo principal | 1. O sistema identifica o bloqueio da conta.<br>2. O sistema envia uma notificação por e-mail ou mensagem informando o bloqueio. |
+
+| - | UC-08: Envio de OV/OC |
+| - | --------------- |
+| Função | Permitir que o usuário envie uma ordem de venda ou compra |
+| Atores | Usuário |
+| Pré-condição | O usuário deve estar autenticado e possuir saldo ou ações |
+| Pós-condição | A ordem será enviada ao mercado |
+| Fluxo principal | 1. O usuário acessa a página de envio de ordens.<br>2. O usuário insere os parâmetros da ordem (ex: quantidade, preço).<br>3. O sistema valida os dados e envia a ordem ao mercado. |
+
+| - | UC-09: Cancelamento de OV/OC |
+| - | --------------- |
+| Função | Permitir que o usuário cancele uma ordem de venda ou compra |
+| Atores | Usuário |
+| Pré-condição | O usuário deve ter uma ordem em andamento |
+| Pós-condição | A ordem será cancelada |
+| Fluxo principal | 1. O usuário acessa a página de ordens em andamento.<br>2. O usuário seleciona a ordem que deseja cancelar.<br>3. O sistema cancela a ordem e notifica o usuário. |
+
+| - | UC-10: Modificação de OV/OC |
+| - | --------------- |
+| Função | Permitir que o usuário modifique uma ordem de venda ou compra já enviada |
+| Atores | Usuário |
+| Pré-condição | O usuário deve ter uma ordem em andamento |
+| Pós-condição | A ordem será modificada e reenviada ao mercado |
+| Fluxo principal | 1. O usuário acessa a página de ordens em andamento.<br>2. O usuário seleciona a ordem que deseja modificar.<br>3. O sistema permite que o usuário modifique os parâmetros e reenvia a ordem ao mercado. |
+
+| - | UC-11: Consulta de status |
+| - | --------------- |
+| Função | Permitir que o usuário consulte o status de suas ordens enviadas |
+| Atores | Usuário |
+| Pré-condição | O usuário deve ter enviado ordens anteriormente |
+| Pós-condição | O usuário visualizará o status atual das suas ordens |
+| Fluxo principal | 1. O usuário acessa a página de consulta de status.<br>2. O sistema exibe o status atual das ordens do usuário. |
+
+| - | UC-12: Consulta de histórico |
+| - | --------------- |
+| Função | Permitir que o usuário consulte o histórico de ordens enviadas |
+| Atores | Usuário |
+| Pré-condição | O usuário deve ter enviado ordens anteriormente |
+| Pós-condição | O usuário visualizará o histórico de todas as ordens enviadas |
+| Fluxo principal | 1. O usuário acessa a página de histórico de ordens.<br>2. O sistema exibe o histórico completo de ordens do usuário. |
+
+| - | UC-13: Permitir OV/OC a mercado |
+| - | --------------- |
+| Função | Permitir que o usuário envie ordens a mercado (sem especificar preço) |
+| Atores | Usuário |
+| Pré-condição | O usuário deve estar autenticado e possuir saldo ou ações |
+| Pós-condição | A ordem será enviada a mercado |
+| Fluxo principal | 1. O usuário seleciona a opção de ordem a mercado.<br>2. O usuário define a quantidade e envia a ordem.<br>3. O sistema envia a ordem ao mercado com o preço atual. |
+
+| - | UC-14: Visualização de OVs/OCs por ação |
+| - | --------------- |
+| Função | Permitir que o usuário visualize todas as ordens de venda ou compra de uma ação específica |
+| Atores | Usuário |
+| Pré-condição | O usuário deve ter enviado ordens de uma ação específica |
+| Pós-condição | O usuário visualizará todas as ordens da ação selecionada |
+| Fluxo principal | 1. O usuário acessa a página de ordens.<br>2. O usuário seleciona uma ação específica.<br>3. O sistema exibe todas as ordens de venda ou compra da ação selecionada. |
+
+| - | UC-15: Envio de OV com gatilho |
+| - | --------------- |
+| Função | Permitir que o usuário envie ordens de venda com gatilhos automáticos (ex: preço-alvo) |
+| Atores | Usuário |
+| Pré-condição | O usuário deve estar autenticado e possuir ações |
+| Pós-condição | A ordem será enviada automaticamente ao atingir o gatilho |
+| Fluxo principal | 1. O usuário acessa a página de envio de ordens.<br>2. O usuário define o gatilho (ex: preço-alvo).<br>3. O sistema envia automaticamente a ordem quando o gatilho for atingido. |
+
+| - | UC-16: Simulação de venda/compra |
+| - | --------------- |
+| Função | Permitir que o usuário simule ordens de venda ou compra sem executá-las |
+| Atores | Usuário |
+| Pré-condição | O usuário deve estar autenticado |
+| Pós-condição | O usuário visualiza os resultados esperados da simulação, sem execução real |
+| Fluxo principal | 1. O usuário acessa a página de simulação de compra/venda.<br>2. O usuário insere os parâmetros da ordem (ex: quantidade, preço).<br>3. O sistema processa a simulação e exibe os resultados (ex: lucro ou perda estimados). |
+
+| - | UC-17: Visualização da carteira |
+| - | --------------- |
+| Função | Permitir que o usuário visualize suas ações e outros ativos em carteira |
+| Atores | Usuário |
+| Pré-condição | O usuário deve possuir ativos na carteira |
+| Pós-condição | O usuário visualiza os detalhes de seus ativos |
+| Fluxo principal | 1. O usuário acessa a página de visualização da carteira.<br>2. O sistema exibe a lista de ativos do usuário, incluindo quantidade e valor atual. |
+
+| - | UC-18: Envio de OC/OV pela carteira |
+| - | --------------- |
+| Função | Permitir que o usuário envie ordens de compra ou venda diretamente pela visualização da sua carteira |
+| Atores | Usuário |
+| Pré-condição | O usuário deve estar autenticado e possuir ativos na carteira |
+| Pós-condição | A ordem será enviada ao mercado |
+| Fluxo principal | 1. O usuário acessa sua carteira.<br>2. O usuário seleciona um ativo e escolhe a opção de enviar uma ordem de compra ou venda.<br>3. O sistema envia a ordem ao mercado. |
+
+| - | UC-19: Agrupamento de ações |
+| - | --------------- |
+| Função | Permitir que o usuário agrupe ações por critérios como setor, desempenho, etc. |
+| Atores | Usuário |
+| Pré-condição | O usuário deve possuir ativos na carteira |
+| Pós-condição | O usuário visualizará suas ações agrupadas de acordo com o critério escolhido |
+| Fluxo principal | 1. O usuário acessa a página de agrupamento de ações.<br>2. O usuário escolhe o critério de agrupamento.<br>3. O sistema agrupa as ações conforme solicitado e exibe a visualização agrupada. |
+
+| - | UC-20: Visualização de extrato por período |
+| - | --------------- |
+| Função | Permitir que o usuário visualize o extrato da sua carteira em um determinado período |
+| Atores | Usuário |
+| Pré-condição | O usuário deve possuir um histórico de transações |
+| Pós-condição | O usuário visualizará o extrato das transações no período especificado |
+| Fluxo principal | 1. O usuário acessa a página de extrato.<br>2. O usuário seleciona o período desejado.<br>3. O sistema exibe o extrato com as transações realizadas no período escolhido. |
+
+| - | UC-21: Cotação das ações |
+| - | --------------- |
+| Função | Permitir que o usuário visualize as cotações das ações em tempo real |
+| Atores | Usuário |
+| Pré-condição | O usuário deve estar autenticado |
+| Pós-condição | O usuário visualizará a cotação atualizada das ações |
+| Fluxo principal | 1. O usuário acessa a página de cotações.<br>2. O sistema exibe as cotações atualizadas das ações desejadas. |
+
+| - | UC-22: Personalização da visualização |
+| - | --------------- |
+| Função | Permitir que o usuário personalize a visualização da sua carteira (ex: ordem das colunas, filtros) |
+| Atores | Usuário |
+| Pré-condição | O usuário deve possuir uma carteira de ativos |
+| Pós-condição | A visualização será personalizada de acordo com as preferências do usuário |
+| Fluxo principal | 1. O usuário acessa a página de visualização da carteira.<br>2. O usuário escolhe as preferências de visualização (ex: ordenar por preço ou setor).<br>3. O sistema salva e exibe a carteira conforme as preferências definidas. |
+
+| - | UC-23: Exibição de altas e baixas |
+| - | --------------- |
+| Função | Permitir que o usuário visualize as maiores altas e baixas do mercado |
+| Atores | Usuário |
+| Pré-condição | O usuário deve estar autenticado |
+| Pós-condição | O usuário visualizará as ações com maiores variações no mercado |
+| Fluxo principal | 1. O usuário acessa a página de exibição de altas e baixas.<br>2. O sistema exibe as ações com maiores variações no mercado, tanto positivas quanto negativas. |
+
+| - | UC-24: Apresentação de gráficos |
+| - | --------------- |
+| Função | Permitir que o usuário visualize gráficos das ações e do mercado |
+| Atores | Usuário |
+| Pré-condição | O usuário deve estar autenticado |
+| Pós-condição | O usuário visualizará gráficos de desempenho de ações e índices de mercado |
+| Fluxo principal | 1. O usuário acessa a página de gráficos.<br>2. O sistema exibe gráficos de desempenho das ações ou índices selecionados pelo usuário. |
+
+| - | UC-25: Exibição de dados das ações |
+| - | --------------- |
+| Função | Permitir que o usuário visualize detalhes das ações, como volume, preço e outros dados financeiros |
+| Atores | Usuário |
+| Pré-condição | O usuário deve estar autenticado |
+| Pós-condição | O usuário visualizará dados detalhados das ações de interesse |
+| Fluxo principal | 1. O usuário acessa a página de dados de ações.<br>2. O sistema exibe os detalhes financeiros das ações selecionadas (ex: volume de negociação, preço atual, P/L). |
+
+| - | UC-26: Notificação sobre ações |
+| - | --------------- |
+| Função | Notificar o usuário sobre eventos relacionados às ações de sua carteira (ex: altas/baixas significativas) |
+| Atores | Usuário |
+| Pré-condição | O usuário deve possuir ações na carteira |
+| Pós-condição | O usuário receberá notificações de eventos relacionados às suas ações |
+| Fluxo principal | 1. O sistema monitora as ações da carteira do usuário.<br>2. Quando ocorre um evento relevante (ex: alta significativa), o sistema envia uma notificação ao usuário. |
+
+
+
+
 

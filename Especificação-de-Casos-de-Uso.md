@@ -86,25 +86,32 @@
 | - | --------------- |
 | Função | Permitir que o usuário modifique uma ordem de venda ou compra já enviada |
 | Atores | Usuário |
-| Pré-condição | O usuário deve ter uma ordem em andamento |
-| Pós-condição | A ordem será modificada e reenviada ao mercado |
-| Fluxo principal | 1. O usuário acessa a página de ordens em andamento.<br>2. O usuário seleciona a ordem que deseja modificar.<br>3. O sistema permite que o usuário modifique os parâmetros e reenvia a ordem ao mercado. |
+| Pré-condição | Usuário deve ter uma ordem em andamento |
+| Pós-condição | Ordem será modificada e reenviada ao mercado |
+| Fluxo Principal | 1. O usuário acessa a página de ordens em andamento.<br>2. O usuário seleciona a ordem que deseja modificar.<br>3. O sistema permite que o usuário modifique os parâmetros e reenvia a ordem ao mercado. |
+| Fluxo Alternativo | 3a. Se o usuário tiver informado parâmetros inválidos, o sistema o informa. |
+| Fluxo Exceção | 3a. Se o banco de dados ou o servidor estiverem fora do ar, o sistema informa o usuário e pede que tente novamente depois. |
 
 | - | UC-11: Consulta de status |
 | - | --------------- |
 | Função | Permitir que o usuário consulte o status de suas ordens enviadas |
 | Atores | Usuário |
-| Pré-condição | O usuário deve ter enviado ordens anteriormente |
-| Pós-condição | O usuário visualizará o status atual das suas ordens |
-| Fluxo principal | 1. O usuário acessa a página de consulta de status.<br>2. O sistema exibe o status atual das ordens do usuário. |
+| Pré-condição | Usuário deve estar autenticado |
+| Pós-condição | Usuário visualizará o status atual das suas ordens |
+| Fluxo Principal | 1. O usuário acessa a página de consulta de status.<br>2. O sistema exibe o status atual das ordens do usuário. |
+| Fluxo Alternativo | 2a. Se o usuário não possuir ordens, o sistema o informa. |
+| Fluxo Exceção | 2a. Se o banco de dados ou o servidor estiverem fora do ar, o sistema informa o usuário e pede que tente novamente depois. |
 
 | - | UC-12: Consulta de histórico |
 | - | --------------- |
 | Função | Permitir que o usuário consulte o histórico de ordens enviadas |
 | Atores | Usuário |
-| Pré-condição | O usuário deve ter enviado ordens anteriormente |
-| Pós-condição | O usuário visualizará o histórico de todas as ordens enviadas |
-| Fluxo principal | 1. O usuário acessa a página de histórico de ordens.<br>2. O sistema exibe o histórico completo de ordens do usuário. |
+| Pré-condição | Usuário deve estar autenticado |
+| Pós-condição | Usuário visualizará o histórico de todas as ordens enviadas |
+| Fluxo Principal | 1. O usuário acessa a página de histórico de ordens.<br>2. O sistema exibe o histórico completo de ordens do usuário. |
+| Fluxo Alternativo | 2a. Se o usuário não possuir ordens, o sistema o informa. |
+| Fluxo Exceção | 2a. Se o banco de dados ou o servidor estiverem fora do ar, o sistema informa o usuário e pede que tente novamente depois. |
+
 
 | - | UC-13: Permitir OV/OC a mercado |
 | - | --------------- |

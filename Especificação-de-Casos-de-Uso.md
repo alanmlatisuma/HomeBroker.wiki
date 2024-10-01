@@ -4,7 +4,7 @@
 | Atores | Usuário |
 | Pré-condição | - |
 | Pós-condição | Usuário terá seu cadastro no sistema e estará apto para login |
-| Fluxo principal | 1. O usuário entra na página de cadastro.<br>2. O usuário preenche o formulário de cadastro, informando nome, e-mail, senha e outros dados.<br>3. Os dados são validados pelo sistema e o cadastro é efetuado.<br>4. Sistema envia e-mail para o email informado pelo usuário para confirmação de cadastro.<br>5. O usuário, por meio do e-mail recebido, confirma sua identidade. |
+| Fluxo Principal | 1. O usuário entra na página de cadastro.<br>2. O usuário preenche o formulário de cadastro, informando nome, e-mail, senha e outros dados.<br>3. Os dados são validados pelo sistema e o cadastro é efetuado.<br>4. Sistema envia e-mail para o email informado pelo usuário para confirmação de cadastro.<br>5. O usuário, por meio do e-mail recebido, confirma sua identidade. |
 | Fluxo Alternativo | 2a. Se já houver um cadastro com o e-mail informado pelo usuário, o sistema notifica o usuário que já existe cadastro com esse e-mail. |
 | Fluxo Exceção | 3a. Se o banco de dados ou o servidor estiverem fora do ar, o sistema informa o usuário e pede que tente novamente depois. |
 
@@ -14,7 +14,7 @@
 | Atores | Usuário |
 | Pré-condição | Usuário possuir um cadastro |
 | Pós-condição | Usuário acessará a parte do sistema que exige autenticação |
-| Fluxo principal | 1. O usuário entra na página de login.<br>2. O usuário preenche o formulário de login, informando e-mail e senha.<br>3. Os dados são validados pelo sistema e o login é efetuado.<br>4. Sistema redireciona usuário para a página inicial. |
+| Fluxo Principal | 1. O usuário entra na página de login.<br>2. O usuário preenche o formulário de login, informando e-mail e senha.<br>3. Os dados são validados pelo sistema e o login é efetuado.<br>4. Sistema redireciona usuário para a página inicial. |
 | Fluxo Alternativo | 2a. Se não houver um cadastro com o e-mail informado pelo usuário, o sistema notifica o usuário que não existe cadastro com esse e-mail. |
 | Fluxo Exceção | 3a. Se o banco de dados ou o servidor estiverem fora do ar, o sistema informa o usuário e pede que tente novamente depois. |
 
@@ -22,58 +22,65 @@
 | - | --------------- |
 | Função | Permitir que o usuário recupere sua senha por meio do e-mail |
 | Atores | Usuário |
-| Pré-condição | O usuário deve estar cadastrado no sistema |
-| Pós-condição | O usuário recebe um link para redefinir a senha |
-| Fluxo principal | 1. O usuário acessa a página de recuperação de senha.<br>2. O usuário informa o e-mail cadastrado.<br>3. O sistema envia um e-mail com um link de recuperação de senha.<br>4. O usuário acessa o link e redefine sua senha. |
+| Pré-condição | Usuário deve estar cadastrado no sistema |
+| Pós-condição | Usuário será redirecionado para página de alteração de senha |
+| Fluxo Principal | 1. O usuário clica em "Esqueci minha senha" na página de login.<br>2. O usuário informa o e-mail cadastrado.<br>3. O sistema envia um e-mail com um link de recuperação de senha.<br>4. O usuário acessa o link e é redirecionado para página de alteração. |
 | Fluxo Alternativo | 2a. Se o e-mail informado não estiver cadastrado, o sistema notifica o usuário. |
+| Fluxo Exceção | 3a. Se o servidor estiver fora do ar, o email não é enviado e o sistema informa o usuário. |
 
 | - | UC-04: Alteração de senha |
 | - | --------------- |
 | Função | Permitir que o usuário altere sua senha |
 | Atores | Usuário |
-| Pré-condição | O usuário deve estar autenticado |
-| Pós-condição | A senha será alterada e o usuário poderá usá-la no próximo login |
-| Fluxo principal | 1. O usuário acessa a página de alteração de senha.<br>2. O usuário insere a senha atual e a nova senha.<br>3. O sistema valida a senha atual e altera para a nova. |
+| Pré-condição | Usuário deve estar autenticado ou ter acessado via link do email |
+| Pós-condição | Usuário terá a senha alterada e poderá usá-la no próximo login |
+| Fluxo Principal | 1. O usuário acessa a página de alteração de senha.<br>2. O usuário insere a senha atual e a nova senha.<br>3. O sistema valida a senha atual e altera para a nova. |
+| Fluxo Alternativo | 2a. Se o usuário tiver acessado via link de recuperação de senha, a senha atual não é exigida.<br> 3a. O sistema altera para a nova senha. |
+| Fluxo Exceção | 3a. Se o banco de dados ou o servidor estiverem fora do ar, o sistema informa o usuário e pede que tente novamente depois. |
 
 | - | UC-05: Modificação de cadastro |
 | - | --------------- |
 | Função | Permitir que o usuário modifique os dados do seu cadastro |
 | Atores | Usuário |
-| Pré-condição | O usuário deve estar autenticado |
-| Pós-condição | O cadastro será atualizado com as novas informações |
-| Fluxo principal | 1. O usuário acessa a página de modificação de cadastro.<br>2. O usuário altera os dados desejados (ex: nome, e-mail).<br>3. O sistema valida e salva as modificações. |
+| Pré-condição | Usuário deve estar autenticado |
+| Pós-condição | Usuário terá seu cadastro atualizado |
+| Fluxo Principal | 1. O usuário acessa a página de modificação de cadastro.<br>2. O usuário altera os dados desejados (ex: nome, e-mail).<br>3. O sistema valida e salva as modificações. |
+| Fluxo Exceção | 3a. Se o banco de dados ou o servidor estiverem fora do ar, o sistema informa o usuário e pede que tente novamente depois. |
 
 | - | UC-06: Guia do iniciante |
 | - | --------------- |
 | Função | Fornecer um guia para novos usuários entenderem o funcionamento do sistema |
 | Atores | Usuário |
-| Pré-condição | - |
-| Pós-condição | O usuário terá acesso a um guia explicativo |
-| Fluxo principal | 1. O usuário acessa a página do guia do iniciante.<br>2. O sistema exibe um tutorial explicando as principais funcionalidades. |
+| Pré-condição | Usuário deve estar autenticado  |
+| Pós-condição | Usuário terá acesso a um guia explicativo |
+| Fluxo Principal | 1. O usuário acessa a página do guia do iniciante.<br>2. O sistema exibe um tutorial explicando as principais funcionalidades. |
 
 | - | UC-07: Notificação por bloqueio |
 | - | --------------- |
 | Função | Notificar o usuário quando sua conta for bloqueada |
 | Atores | Usuário |
-| Pré-condição | A conta do usuário precisa ter sido bloqueada |
-| Pós-condição | O usuário receberá uma notificação sobre o bloqueio |
-| Fluxo principal | 1. O sistema identifica o bloqueio da conta.<br>2. O sistema envia uma notificação por e-mail ou mensagem informando o bloqueio. |
+| Pré-condição | Usuário ter tido sua conta bloqueada |
+| Pós-condição | Usuário estará ciente do bloqueio |
+| Fluxo Principal | 1. O sistema identifica o bloqueio da conta.<br>2. O sistema envia uma notificação por e-mail ou mensagem informando o bloqueio. |
 
 | - | UC-08: Envio de OV/OC |
 | - | --------------- |
 | Função | Permitir que o usuário envie uma ordem de venda ou compra |
 | Atores | Usuário |
-| Pré-condição | O usuário deve estar autenticado e possuir saldo ou ações |
-| Pós-condição | A ordem será enviada ao mercado |
-| Fluxo principal | 1. O usuário acessa a página de envio de ordens.<br>2. O usuário insere os parâmetros da ordem (ex: quantidade, preço).<br>3. O sistema valida os dados e envia a ordem ao mercado. |
+| Pré-condição | Usuário estar autenticado e possuir saldo ou ações |
+| Pós-condição | Ordem será enviada ao mercado |
+| Fluxo Principal | 1. O usuário acessa a página de envio de ordens.<br>2. O usuário insere os parâmetros da ordem (ex: quantidade, preço).<br>3. O sistema valida os dados e envia a ordem ao mercado. |
+| Fluxo Alternativo | 2a. Se o usuário tiver informado parâmetros inválidos, o sistema o informa. |
+| Fluxo Exceção | 3a. Se o banco de dados ou o servidor estiverem fora do ar, o sistema informa o usuário e pede que tente novamente depois. |
 
 | - | UC-09: Cancelamento de OV/OC |
 | - | --------------- |
 | Função | Permitir que o usuário cancele uma ordem de venda ou compra |
 | Atores | Usuário |
-| Pré-condição | O usuário deve ter uma ordem em andamento |
-| Pós-condição | A ordem será cancelada |
-| Fluxo principal | 1. O usuário acessa a página de ordens em andamento.<br>2. O usuário seleciona a ordem que deseja cancelar.<br>3. O sistema cancela a ordem e notifica o usuário. |
+| Pré-condição | Usuário deve ter uma ordem em andamento |
+| Pós-condição | Ordem será cancelada |
+| Fluxo Principal | 1. O usuário acessa a página de ordens em andamento.<br>2. O usuário seleciona a ordem que deseja cancelar.<br>3. O sistema cancela a ordem e notifica o usuário. |
+| Fluxo Exceção | 3a. Se o banco de dados ou o servidor estiverem fora do ar, o sistema informa o usuário e pede que tente novamente depois. |
 
 | - | UC-10: Modificação de OV/OC |
 | - | --------------- |

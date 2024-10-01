@@ -117,113 +117,125 @@
 | - | --------------- |
 | Função | Permitir que o usuário envie ordens a mercado (sem especificar preço) |
 | Atores | Usuário |
-| Pré-condição | O usuário deve estar autenticado e possuir saldo ou ações |
+| Pré-condição | Usuário deve estar autenticado e possuir saldo ou ações |
 | Pós-condição | A ordem será enviada a mercado |
-| Fluxo principal | 1. O usuário seleciona a opção de ordem a mercado.<br>2. O usuário define a quantidade e envia a ordem.<br>3. O sistema envia a ordem ao mercado com o preço atual. |
+| Fluxo Principal | 1. O usuário seleciona a opção de ordem a mercado.<br>2. O usuário define a quantidade e envia a ordem.<br>3. O sistema envia a ordem ao mercado com o preço atual. |
+| Fluxo Exceção | 3a. Se o banco de dados ou o servidor estiverem fora do ar, o sistema informa o usuário e pede que tente novamente depois. |
 
 | - | UC-14: Visualização de OVs/OCs por ação |
 | - | --------------- |
 | Função | Permitir que o usuário visualize todas as ordens de venda ou compra de uma ação específica |
 | Atores | Usuário |
-| Pré-condição | O usuário deve ter enviado ordens de uma ação específica |
-| Pós-condição | O usuário visualizará todas as ordens da ação selecionada |
-| Fluxo principal | 1. O usuário acessa a página de ordens.<br>2. O usuário seleciona uma ação específica.<br>3. O sistema exibe todas as ordens de venda ou compra da ação selecionada. |
+| Pré-condição | Usuário deve ter enviado ordens de uma ação específica |
+| Pós-condição | Usuário visualizará todas as ordens da ação selecionada |
+| Fluxo Principal | 1. O usuário acessa a página de ordens.<br>2. O usuário seleciona uma ação específica.<br>3. O sistema exibe todas as ordens de venda ou compra da ação selecionada. |
+| Fluxo Exceção | 3a. Se o banco de dados ou o servidor estiverem fora do ar, o sistema informa o usuário e pede que tente novamente depois. |
 
-| - | UC-15: Envio de OV com gatilho |
+| - | UC-15: Envio de OV/OC com gatilho |
 | - | --------------- |
-| Função | Permitir que o usuário envie ordens de venda com gatilhos automáticos (ex: preço-alvo) |
+| Função | Permitir que o usuário envie ordens com gatilhos automáticos (ex: preço-alvo) |
 | Atores | Usuário |
-| Pré-condição | O usuário deve estar autenticado e possuir ações |
-| Pós-condição | A ordem será enviada automaticamente ao atingir o gatilho |
-| Fluxo principal | 1. O usuário acessa a página de envio de ordens.<br>2. O usuário define o gatilho (ex: preço-alvo).<br>3. O sistema envia automaticamente a ordem quando o gatilho for atingido. |
+| Pré-condição | Usuário deve estar autenticado e possuir ações |
+| Pós-condição | Ordem será enviada automaticamente ao atingir o gatilho |
+| Fluxo Principal | 1. O usuário acessa a página de envio de ordens.<br>2. O usuário define o gatilho (ex: preço-alvo).<br>3. O sistema envia automaticamente a ordem quando o gatilho for atingido. |
+| Fluxo Exceção | 3a. Se o banco de dados ou o servidor estiverem fora do ar, o sistema informa o usuário e pede que tente novamente depois. |
 
 | - | UC-16: Simulação de venda/compra |
 | - | --------------- |
 | Função | Permitir que o usuário simule ordens de venda ou compra sem executá-las |
 | Atores | Usuário |
-| Pré-condição | O usuário deve estar autenticado |
-| Pós-condição | O usuário visualiza os resultados esperados da simulação, sem execução real |
-| Fluxo principal | 1. O usuário acessa a página de simulação de compra/venda.<br>2. O usuário insere os parâmetros da ordem (ex: quantidade, preço).<br>3. O sistema processa a simulação e exibe os resultados (ex: lucro ou perda estimados). |
+| Pré-condição | Usuário deve estar autenticado |
+| Pós-condição | Usuário visualizará os resultados esperados da simulação, sem execução real |
+| Fluxo Principal | 1. O usuário acessa a página de simulação de compra/venda.<br>2. O usuário insere os parâmetros da ordem (ex: quantidade, preço).<br>3. O sistema processa a simulação e exibe os resultados (ex: lucro ou perda estimados). |
 
 | - | UC-17: Visualização da carteira |
 | - | --------------- |
 | Função | Permitir que o usuário visualize suas ações e outros ativos em carteira |
 | Atores | Usuário |
-| Pré-condição | O usuário deve possuir ativos na carteira |
-| Pós-condição | O usuário visualiza os detalhes de seus ativos |
-| Fluxo principal | 1. O usuário acessa a página de visualização da carteira.<br>2. O sistema exibe a lista de ativos do usuário, incluindo quantidade e valor atual. |
+| Pré-condição | Usuário deve possuir ativos na carteira |
+| Pós-condição | Usuário visualizará os detalhes de seus ativos |
+| Fluxo Principal | 1. O usuário acessa a página de visualização da carteira.<br>2. O sistema exibe a lista de ativos do usuário, incluindo quantidade e valor atual. |
+| Fluxo Exceção | 2a. Se o banco de dados ou o servidor estiverem fora do ar, o sistema informa o usuário e pede que tente novamente depois. |
+
 
 | - | UC-18: Envio de OC/OV pela carteira |
 | - | --------------- |
 | Função | Permitir que o usuário envie ordens de compra ou venda diretamente pela visualização da sua carteira |
 | Atores | Usuário |
-| Pré-condição | O usuário deve estar autenticado e possuir ativos na carteira |
-| Pós-condição | A ordem será enviada ao mercado |
-| Fluxo principal | 1. O usuário acessa sua carteira.<br>2. O usuário seleciona um ativo e escolhe a opção de enviar uma ordem de compra ou venda.<br>3. O sistema envia a ordem ao mercado. |
+| Pré-condição | Usuário deve estar autenticado e possuir ativos na carteira |
+| Pós-condição | Ordem será enviada ao mercado |
+| Fluxo Principal | 1. O usuário acessa sua carteira.<br>2. O usuário seleciona um ativo e escolhe a opção de enviar uma ordem de compra ou venda.<br>3. O sistema envia a ordem ao mercado. |
+| Fluxo Exceção | 3a. Se o banco de dados ou o servidor estiverem fora do ar, o sistema informa o usuário e pede que tente novamente depois. |
+
 
 | - | UC-19: Agrupamento de ações |
 | - | --------------- |
 | Função | Permitir que o usuário agrupe ações por critérios como setor, desempenho, etc. |
 | Atores | Usuário |
-| Pré-condição | O usuário deve possuir ativos na carteira |
-| Pós-condição | O usuário visualizará suas ações agrupadas de acordo com o critério escolhido |
-| Fluxo principal | 1. O usuário acessa a página de agrupamento de ações.<br>2. O usuário escolhe o critério de agrupamento.<br>3. O sistema agrupa as ações conforme solicitado e exibe a visualização agrupada. |
+| Pré-condição | Usuário deve possuir ativos na carteira |
+| Pós-condição | Usuário visualizará suas ações agrupadas de acordo com o critério escolhido |
+| Fluxo Principal | 1. O usuário acessa a página de agrupamento de ações.<br>2. O usuário escolhe o critério de agrupamento.<br>3. O sistema agrupa as ações conforme solicitado e exibe a visualização agrupada. |
 
 | - | UC-20: Visualização de extrato por período |
 | - | --------------- |
 | Função | Permitir que o usuário visualize o extrato da sua carteira em um determinado período |
 | Atores | Usuário |
-| Pré-condição | O usuário deve possuir um histórico de transações |
-| Pós-condição | O usuário visualizará o extrato das transações no período especificado |
-| Fluxo principal | 1. O usuário acessa a página de extrato.<br>2. O usuário seleciona o período desejado.<br>3. O sistema exibe o extrato com as transações realizadas no período escolhido. |
+| Pré-condição | Usuário deve possuir um histórico de transações |
+| Pós-condição | Usuário visualizará o extrato das transações no período especificado |
+| Fluxo Principal | 1. O usuário acessa a página de extrato.<br>2. O usuário seleciona o período desejado.<br>3. O sistema exibe o extrato com as transações realizadas no período escolhido. |
 
 | - | UC-21: Cotação das ações |
 | - | --------------- |
 | Função | Permitir que o usuário visualize as cotações das ações em tempo real |
 | Atores | Usuário |
-| Pré-condição | O usuário deve estar autenticado |
-| Pós-condição | O usuário visualizará a cotação atualizada das ações |
-| Fluxo principal | 1. O usuário acessa a página de cotações.<br>2. O sistema exibe as cotações atualizadas das ações desejadas. |
+| Pré-condição | Usuário deve estar autenticado |
+| Pós-condição | Usuário visualizará a cotação atualizada das ações |
+| Fluxo Principal | 1. O usuário acessa a página de cotações.<br>2. O sistema exibe as cotações atualizadas das ações desejadas. |
 
 | - | UC-22: Personalização da visualização |
 | - | --------------- |
 | Função | Permitir que o usuário personalize a visualização da sua carteira (ex: ordem das colunas, filtros) |
 | Atores | Usuário |
-| Pré-condição | O usuário deve possuir uma carteira de ativos |
-| Pós-condição | A visualização será personalizada de acordo com as preferências do usuário |
-| Fluxo principal | 1. O usuário acessa a página de visualização da carteira.<br>2. O usuário escolhe as preferências de visualização (ex: ordenar por preço ou setor).<br>3. O sistema salva e exibe a carteira conforme as preferências definidas. |
+| Pré-condição | Usuário deve possuir uma carteira de ativos |
+| Pós-condição | Usuário terá visualização personalizada |
+| Fluxo Principal | 1. O usuário acessa a página de visualização da carteira.<br>2. O usuário escolhe as preferências de visualização (ex: ordenar por preço ou setor).<br>3. O sistema salva e exibe a carteira conforme as preferências definidas. |
+| Fluxo Exceção | 3a. Se o banco de dados ou o servidor estiverem fora do ar, o sistema informa o usuário e pede que tente novamente depois. |
+
 
 | - | UC-23: Exibição de altas e baixas |
 | - | --------------- |
 | Função | Permitir que o usuário visualize as maiores altas e baixas do mercado |
-| Atores | Usuário |
-| Pré-condição | O usuário deve estar autenticado |
-| Pós-condição | O usuário visualizará as ações com maiores variações no mercado |
-| Fluxo principal | 1. O usuário acessa a página de exibição de altas e baixas.<br>2. O sistema exibe as ações com maiores variações no mercado, tanto positivas quanto negativas. |
+| Atores | Usuário, API Bolsa |
+| Pré-condição | Usuário deve estar autenticado |
+| Pós-condição | Usuário visualizará as ações com maiores variações no mercado |
+| Fluxo Principal | 1. O usuário acessa a página de exibição de altas e baixas.<br>2. O sistema faz uma requisição para a API da bolsa.<br>3. API da bolsa retorna as altas e baixas do mercado.<br>4. Sistema exibe as informações recebidas para o usuário |
+| Fluxo Exceção | 3a. Caso a API da bolsa esteja com problemas internos, o sistema deve informar tal fato ao usuário | 
 
 | - | UC-24: Apresentação de gráficos |
 | - | --------------- |
 | Função | Permitir que o usuário visualize gráficos das ações e do mercado |
-| Atores | Usuário |
-| Pré-condição | O usuário deve estar autenticado |
-| Pós-condição | O usuário visualizará gráficos de desempenho de ações e índices de mercado |
-| Fluxo principal | 1. O usuário acessa a página de gráficos.<br>2. O sistema exibe gráficos de desempenho das ações ou índices selecionados pelo usuário. |
+| Atores | Usuário, API Bolsa |
+| Pré-condição | Usuário deve estar autenticado |
+| Pós-condição | Usuário visualizará gráficos de desempenho de ações e índices de mercado |
+| Fluxo Principal | 1. O usuário acessa a página de gráficos.<br>2. O sistema faz uma requisição para a API da bolsa.<br>3. API da bolsa retorna os dados relevantes para os gráficos.<br>4. Sistema exibe as informações recebidas para o usuário |
+| Fluxo Exceção | 3a. Caso a API da bolsa esteja com problemas internos, o sistema deve informar tal fato ao usuário | 
 
 | - | UC-25: Exibição de dados das ações |
 | - | --------------- |
 | Função | Permitir que o usuário visualize detalhes das ações, como volume, preço e outros dados financeiros |
-| Atores | Usuário |
-| Pré-condição | O usuário deve estar autenticado |
-| Pós-condição | O usuário visualizará dados detalhados das ações de interesse |
-| Fluxo principal | 1. O usuário acessa a página de dados de ações.<br>2. O sistema exibe os detalhes financeiros das ações selecionadas (ex: volume de negociação, preço atual, P/L). |
+| Atores | Usuário, API Bolsa |
+| Pré-condição | Usuário deve estar autenticado |
+| Pós-condição | Usuário visualizará dados detalhados das ações de interesse |
+| Fluxo Principal | 1. O usuário acessa a página de dados de ações.<br>2. O sistema faz uma requisição para a API da bolsa.<br>3. API da bolsa retorna os dados relevantes das ações selecionadas.<br>4. Sistema exibe as informações recebidas para o usuário |
+| Fluxo Exceção | 3a. Caso a API da bolsa esteja com problemas internos, o sistema deve informar tal fato ao usuário | 
 
 | - | UC-26: Notificação sobre ações |
 | - | --------------- |
 | Função | Notificar o usuário sobre eventos relacionados às ações de sua carteira (ex: altas/baixas significativas) |
 | Atores | Usuário |
-| Pré-condição | O usuário deve possuir ações na carteira |
-| Pós-condição | O usuário receberá notificações de eventos relacionados às suas ações |
-| Fluxo principal | 1. O sistema monitora as ações da carteira do usuário.<br>2. Quando ocorre um evento relevante (ex: alta significativa), o sistema envia uma notificação ao usuário. |
+| Pré-condição | Usuário deve possuir ações na carteira |
+| Pós-condição | Usuário receberá notificações de eventos relacionados às suas ações |
+| Fluxo Principal | 1. O sistema monitora as ações da carteira do usuário.<br>2. Quando ocorre um evento relevante (ex: alta significativa), o sistema envia uma notificação ao usuário. |
 
 
 

@@ -11,8 +11,10 @@
 ![modificacao-cadastro](https://github.com/user-attachments/assets/95cc43c7-7e5e-4243-ad69-eba89a7cbb0e)
 
 ### UC-06: Guia do iniciante
+![guia-inici](https://github.com/user-attachments/assets/fd02f4b2-c541-4f8a-8756-e9b023ac6212)
 
 ### UC-07: Notificação por bloqueio
+![notifi-bloq](https://github.com/user-attachments/assets/6323763a-5825-4edd-a498-e2feab32e6e3)
 
 ### UC-08: Envio de OV/OC
 ![envio-ordem](https://github.com/user-attachments/assets/2e96609c-11dd-4540-bec8-ec65bf45187f)
@@ -45,6 +47,7 @@
 ![visu-carteira](https://github.com/user-attachments/assets/27d58947-6f52-4e34-b091-760929c534a2)
 
 ### UC-18: Envio de OC/OV pela carteira
+![envio-ordem-carteira](https://github.com/user-attachments/assets/da6c1b5a-4198-49ff-a4ad-bcacbb576c1a)
 
 ### UC-19: Agrupamento de ações
 ![agrup-acoes](https://github.com/user-attachments/assets/6b5498ed-10ac-4a79-b398-478fde329149)
@@ -56,11 +59,16 @@
 ![cotacao-acoes](https://github.com/user-attachments/assets/293f20f3-465b-4407-902d-8be9a3630b8d)
 
 ### UC-22: Personalização da visualização
+![perso-visu](https://github.com/user-attachments/assets/623d24bf-855c-435b-83d0-238de038bd9c)
 
 ### UC-23: Exibição de altas e baixas
+![exibi-altas-baixas](https://github.com/user-attachments/assets/98dd5480-c4b0-4739-8a9a-ce5e7f6d622c)
 
 ### UC-24: Apresentação de gráficos
+![apre-grafi](https://github.com/user-attachments/assets/1a88a657-eb1d-4bea-8bac-2ff300f7bcfe)
 
 ### UC-25: Exibição de dados das ações
+![exi-dados-acoes](https://github.com/user-attachments/assets/dce8a421-db94-4f39-8126-c4ded5157cc4)
 
 ### UC-26: Notificação sobre ações
+![noti-acoes](https://github.com/user-attachments/assets/b031ddc7-0fbd-4aca-8ca1-68bdaa37ec0f)

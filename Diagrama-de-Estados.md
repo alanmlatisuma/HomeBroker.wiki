@@ -34,9 +34,8 @@
 ### UC-16: Simulação de venda/compra
 ![simu-venda-compra](https://github.com/user-attachments/assets/cb2400b7-80eb-47de-b69e-e8062ab7bb33)
 
-### UC-17: Visualização da carteira
-
 ### UC-18: Envio de OC/OV pela carteira
+![envio-ordem-carteira](https://github.com/user-attachments/assets/0344d7b0-7a26-4287-954b-93bd7b81032f)
 
 ### UC-19: Agrupamento de ações
 

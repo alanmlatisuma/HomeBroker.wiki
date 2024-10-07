@@ -17,16 +17,22 @@
 ### UC-10: Modificação de OV/OC
 
 ### UC-11: Consulta de status
+![consulta-tatus](https://github.com/user-attachments/assets/0932ac25-5c21-4af9-86cf-5788c35eb1e0)
 
 ### UC-12: Consulta de histórico
+![consulta-historico](https://github.com/user-attachments/assets/40a982dc-c36b-44d6-b85b-10f41f7281ae)
 
 ### UC-13: Permitir OV/OC a mercado
+![permitir-ordem-mercado](https://github.com/user-attachments/assets/6d52338c-36ca-4dd3-9b66-037d74363a2e)
 
 ### UC-14: Visualização de OVs/OCs por ação
+![visu-ordem-acao](https://github.com/user-attachments/assets/11a43020-a16f-4db3-818e-8cd2249246fe)
 
 ### UC-15: Envio de OV/OC com gatilho
+![envio-ordem-gatilho](https://github.com/user-attachments/assets/94aac9a3-d786-45a0-a409-a288f6c5d477)
 
 ### UC-16: Simulação de venda/compra
+![simu-venda-compra](https://github.com/user-attachments/assets/cb2400b7-80eb-47de-b69e-e8062ab7bb33)
 
 ### UC-17: Visualização da carteira
 

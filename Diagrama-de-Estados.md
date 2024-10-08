@@ -1,10 +1,14 @@
 ### UC-01: Cadastro
+<img width="100%" alt="Screenshot 2024-10-08 at 16 56 48" src="https://github.com/user-attachments/assets/abcccaaf-d1d8-4864-8da0-4449894d1674">
 
 ### UC-02: Login
+<img width="100%" alt="Screenshot 2024-10-08 at 16 57 07" src="https://github.com/user-attachments/assets/444e287a-365a-491a-8cd5-53b7356c2d37">
 
 ### UC-03: Recuperação de senha via email e UC-04: Alteração de senha
+<img width="100%" alt="Screenshot 2024-10-08 at 16 57 13" src="https://github.com/user-attachments/assets/b2254c16-d31a-49e4-ad6d-09c9d1110818">
 
 ### UC-05: Modificação de cadastro
+<img width="100%" alt="Screenshot 2024-10-08 at 16 57 18" src="https://github.com/user-attachments/assets/929ba928-a67e-44a1-90df-303c6f39320e">
 
 ### UC-06: Guia do iniciante
 

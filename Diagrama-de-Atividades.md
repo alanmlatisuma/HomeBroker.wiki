@@ -10,7 +10,12 @@
 ### UC-05: Modificação de cadastro
 <img width="100%" alt="4" src="https://github.com/user-attachments/assets/1321ffd6-b77a-4fbd-af3c-6e193035026d">
 
+### UC-06: Guia do iniciante
+![Captura de Tela 2024-10-15 às 18 35 38](https://github.com/user-attachments/assets/74f0c99b-7f1f-48e5-b7ef-b46b3c9e77de)
+
 ### UC-07: Notificação por bloqueio
+![Captura de Tela 2024-10-15 às 18 41 37](https://github.com/user-attachments/assets/a87df5b5-30c0-4a16-aedd-c00a7bfca813)
+
 
 ### UC-08: Envio de OV/OC
 
@@ -46,11 +51,16 @@
 ### UC-21: Cotação das ações
 
 ### UC-22: Personalização da visualização
+![Captura de Tela 2024-10-15 às 18 33 47](https://github.com/user-attachments/assets/fb144b42-63a6-470c-945c-56b02e480259)
 
 ### UC-23: Exibição de altas e baixas
+![Captura de Tela 2024-10-15 às 18 33 51](https://github.com/user-attachments/assets/2c16838a-945a-44eb-9211-7c0c41dda309)
 
 ### UC-24: Apresentação de gráficos
+![Captura de Tela 2024-10-15 às 18 33 56](https://github.com/user-attachments/assets/9a466287-dfcd-4e9f-93f1-756fe0b50213)
 
 ### UC-25: Exibição de dados das ações
+![Captura de Tela 2024-10-15 às 18 34 01](https://github.com/user-attachments/assets/db1ce0de-811b-4999-94e7-b963f62f3514)
 
 ### UC-26: Notificação sobre ações
+![Captura de Tela 2024-10-15 às 18 34 05](https://github.com/user-attachments/assets/447fea2c-80ec-4ed7-93d8-1f57d41a6834)

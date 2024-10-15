@@ -19,18 +19,25 @@
 ### UC-10: Modificação de OV/OC
 
 ### UC-11: Consulta de status
+![Captura de tela 2024-10-15 184154](https://github.com/user-attachments/assets/8b1d5c38-9d59-4e43-875e-4ac97d3dcf55)
 
 ### UC-12: Consulta de histórico
+![Captura de tela 2024-10-15 184324](https://github.com/user-attachments/assets/11ec3a13-4c11-4619-8d6b-a964f9ad72d8)
 
 ### UC-13: Permitir OV/OC a mercado
+![Captura de tela 2024-10-15 184347](https://github.com/user-attachments/assets/8e72462d-c1fa-4285-b093-0402c5edaf90)
 
 ### UC-14: Visualização de OVs/OCs por ação
+![Captura de tela 2024-10-15 184416](https://github.com/user-attachments/assets/b93b3839-b9b3-4d38-8da2-4a600f3067c8)
 
 ### UC-15: Envio de OV/OC com gatilho
+![Captura de tela 2024-10-15 184603](https://github.com/user-attachments/assets/e1063d5a-61e0-43cb-9e37-126ff4955f48)
 
-### UC-16: Simulação de venda/compra
+### UC-16: Simulação de venda
+![Captura de tela 2024-10-15 184639](https://github.com/user-attachments/assets/2dbd653b-f9be-47c2-bbfb-82698941b77d)
 
 ### UC-18: Envio de OC/OV pela carteira
+![Captura de tela 2024-10-15 184707](https://github.com/user-attachments/assets/1a7eae99-805b-4f6e-990b-8c4c50d9bdc2)
 
 ### UC-19: Agrupamento de ações
 

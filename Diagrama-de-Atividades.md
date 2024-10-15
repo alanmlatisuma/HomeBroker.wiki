@@ -1,10 +1,14 @@
 ### UC-01: Cadastro
+<img width="100%" alt="1" src="https://github.com/user-attachments/assets/933e49b5-8193-4fba-bf92-44cbf65cc849">
 
 ### UC-02: Login
+<img width="100%" alt="2" src="https://github.com/user-attachments/assets/a193b902-7382-4b0b-ad5e-f25dea42e3d0">
 
 ### UC-03: Recuperação de senha via email e UC-04: Alteração de senha
+<img width="100%" alt="3" src="https://github.com/user-attachments/assets/cb57e037-63ac-4a5e-9974-43d3038dbe5a">
 
 ### UC-05: Modificação de cadastro
+<img width="100%" alt="4" src="https://github.com/user-attachments/assets/1321ffd6-b77a-4fbd-af3c-6e193035026d">
 
 ### UC-07: Notificação por bloqueio
 

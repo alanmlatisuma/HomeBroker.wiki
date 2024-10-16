@@ -16,12 +16,14 @@
 ### UC-07: Notificação por bloqueio
 ![Captura de Tela 2024-10-15 às 18 41 37](https://github.com/user-attachments/assets/a87df5b5-30c0-4a16-aedd-c00a7bfca813)
 
-
 ### UC-08: Envio de OV/OC
+<img width="100%" alt="2" src="https://github.com/user-attachments/assets/6b75db12-e59c-4ba9-9dad-f92891d8b637">
 
 ### UC-09: Cancelamento de OV/OC
+<img width="100%" alt="2" src="https://github.com/user-attachments/assets/8324cf39-52ad-4ed6-b6ef-d7e9c361d2d2">
 
 ### UC-10: Modificação de OV/OC
+<img width="100%" alt="2" src="https://github.com/user-attachments/assets/d674e55a-7ea0-4827-b0d8-0b46f8a4365c">
 
 ### UC-11: Consulta de status
 ![Captura de tela 2024-10-15 184154](https://github.com/user-attachments/assets/8b1d5c38-9d59-4e43-875e-4ac97d3dcf55)
@@ -45,10 +47,13 @@
 ![Captura de tela 2024-10-15 184707](https://github.com/user-attachments/assets/1a7eae99-805b-4f6e-990b-8c4c50d9bdc2)
 
 ### UC-19: Agrupamento de ações
+<img width="100%" alt="2" src="https://github.com/user-attachments/assets/09019816-8eb6-4195-b54f-77f6b9f5a946">
 
 ### UC-20: Visualização de extrato por período
+<img width="100%" alt="2" src="https://github.com/user-attachments/assets/82b1dad0-722a-48e7-adb7-d988bc3ac7d9">
 
 ### UC-21: Cotação das ações
+<img width="100%" alt="2" src="https://github.com/user-attachments/assets/739c9927-8fff-48e9-8601-2272fd7851e1">
 
 ### UC-22: Personalização da visualização
 ![Captura de Tela 2024-10-15 às 18 33 47](https://github.com/user-attachments/assets/fb144b42-63a6-470c-945c-56b02e480259)
